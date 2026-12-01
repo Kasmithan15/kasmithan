@@ -59,7 +59,7 @@ function Card({ p, i, focus, setHover, wrapRef }) {
           <div className="pcard__links">
             {p.live && (
               <a href={p.live} target="_blank" rel="noreferrer" className="btn btn--gold btn--sm">
-                Live site <ArrowUpRight size={14} />
+                {p.liveLabel || 'Live site'} <ArrowUpRight size={14} />
               </a>
             )}
             <a href={p.repo} target="_blank" rel="noreferrer" className="btn btn--ghost btn--sm">

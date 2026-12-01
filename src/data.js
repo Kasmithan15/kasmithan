@@ -21,14 +21,6 @@ export const about = {
   ],
 }
 
-// Stats are counted from the projects and skills below — keep them honest.
-export const stats = [
-  { value: 9, suffix: '', label: 'Projects built' },
-  { value: 20, suffix: '+', label: 'Technologies used' },
-  { value: 2, suffix: '', label: 'Live deployments' },
-  { text: 'BSc IT', label: 'SLIIT · In progress' },
-]
-
 export const projects = [
   {
     title: 'Invitely',
@@ -43,6 +35,8 @@ export const projects = [
       ['Data', 'PostgreSQL · Supabase Storage'],
     ],
     repo: 'https://github.com/Kasmithan15/invitely',
+    live: 'https://kasmithan15.github.io/invitely/',
+    liveLabel: 'Live demo',
   },
   {
     title: 'Sip & Soul Café',
@@ -57,6 +51,7 @@ export const projects = [
       ['Auth', 'Accounts · password reset'],
     ],
     repo: 'https://github.com/Kasmithan15/sip-and-soul',
+    live: 'https://kasmithan15.github.io/sip-and-soul/',
   },
   {
     title: 'Zinorah',
@@ -84,8 +79,10 @@ export const projects = [
       ['Build', 'Vanilla JS · no build step'],
       ['Backend', 'Firebase Auth + Firestore'],
       ['Roles', 'Customer + Admin login'],
+      ['Status', 'Live'],
     ],
     repo: 'https://github.com/Kasmithan15/scoop-and-swirl',
+    live: 'https://kasmithan15.github.io/scoop-and-swirl/',
   },
   {
     title: 'Smart Service Finder',
@@ -140,8 +137,10 @@ export const projects = [
       ['Build', 'Static HTML + CSS'],
       ['Focus', 'Brand & menu showcase'],
       ['Layout', 'Fully responsive'],
+      ['Status', 'Live'],
     ],
     repo: 'https://github.com/Kasmithan15/crust-and-ember',
+    live: 'https://kasmithan15.github.io/crust-and-ember/',
   },
   {
     title: 'Smart Tourist Guide',
@@ -230,4 +229,12 @@ export const journey = [
     org: 'SLIIT · Sri Lanka',
     text: 'Studying software engineering, web development and design while building real projects alongside coursework.',
   },
+]
+
+// Stats are counted from the lists above, so they stay correct as you add projects.
+export const stats = [
+  { value: projects.length, suffix: '', label: 'Projects built' },
+  { value: 20, suffix: '+', label: 'Technologies used' },
+  { value: projects.filter((p) => p.live).length, suffix: '', label: 'Live deployments' },
+  { text: 'BSc IT', label: 'SLIIT · In progress' },
 ]
